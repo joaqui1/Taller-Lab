@@ -30817,12 +30817,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-08T03:09:26.048289+00:00",
-    "finished_at": "2026-12-08T03:11:32.706569+00:00",
+    "started_at": "2026-12-08T07:45:43.276382+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-08T07:45:43.277080+00:00"
   }
 }
