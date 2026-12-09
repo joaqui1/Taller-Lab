@@ -31301,12 +31301,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-09T06:49:13.836997+00:00",
-    "finished_at": "2026-12-09T06:51:20.358552+00:00",
+    "started_at": "2026-12-09T17:23:25.630064+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-09T17:23:25.630975+00:00"
   }
 }
