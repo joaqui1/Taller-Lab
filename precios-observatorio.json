@@ -32572,193 +32572,678 @@
       "model_id": "lusqtoff-scl7108",
       "observed_at": "2026-12-12T03:22:38.648177+00:00",
       "day_art": "2026-12-12"
+    },
+    {
+      "price_ars": "276136.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "2a1e982b2f152fc060a50d27e24030ea8f95ca30c631458aaf06c8819afcf544",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc2550b8",
+      "observed_at": "2026-12-13T05:21:47.549161+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "317562.00",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "6ef546e5566b437a3d30a87968821d6927773df557f9637238f8922ca660c258",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc2550bk",
+      "observed_at": "2026-12-13T05:21:50.442223+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "517762.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "8017c15050a120b4535f06da47076fe9383f2e40532b1b64b7e997cfd3ac26c6",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc3550bk",
+      "observed_at": "2026-12-13T05:21:53.422377+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "207116.00",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "5df7a73b5f2263acd44871ae9423d2745882ac5bcd3f7578be8f9ae71fcc29ce",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc0122",
+      "observed_at": "2026-12-13T05:21:56.394345+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": null,
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "5717a77256474d34d0fe2fe01b4e6c7e936005ab57bcbd731b83386fcca0c36a",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc40100",
+      "observed_at": "2026-12-13T05:21:59.457336+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "1340088.75",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "52d0014c82454d7a575b2bd3b1338eff10d8844ce738dc82f75edf8d2a76bbbe",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc30100",
+      "observed_at": "2026-12-13T05:22:02.427364+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "78246.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "a2043b3c864ae888477f5e6881cebdf1e3a3cb97a52d9accce0ebcf0c2af4f18",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-mcl1508",
+      "observed_at": "2026-12-13T05:22:05.404641+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "69034.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "0e00ec4d2991e02b58a47c0c82d1c8c01b5fdc332753b109f0729a5c23a5166c",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lc826",
+      "observed_at": "2026-12-13T05:22:08.425802+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "128870.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "1c1414ff6f801101627c4cd0f47ea0c51af0f051f75a1ebcf44d113f3e38e591",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-hl120",
+      "observed_at": "2026-12-13T05:22:11.164888+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "103558.00",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "73acfbc7c7e5f492e55725bf5efd2d2e37c5f39afe300d0b39dbfbd6cc901f19",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-hl1007",
+      "observed_at": "2026-12-13T05:22:14.421118+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "287644.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "97aaa8af97f71e2d07e96be3bce94202234c400ee8fab1bc9510ed8863143970",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-hl18008",
+      "observed_at": "2026-12-13T05:22:17.172922+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "391202.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "42700cf6f2578c91e87eb667e38a1dd37f5299ceba6d8956ffb11a1e23e14ffc",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-hl21009",
+      "observed_at": "2026-12-13T05:22:20.193733+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "930000.00",
+      "reference_ars": "1200000.00",
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "fd84f1bb424989948d2324414c333764ec591a23940b6260237eb1503da3d38f",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-ghp450",
+      "observed_at": "2026-12-13T05:22:23.637643+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "181683.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "4acd375868d446a4d194a0e25bcd1103459e22b2ed4a5e9a89bbbb98bcbef005",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "belarra-h1200",
+      "observed_at": "2026-12-13T05:22:28.361383+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "224596.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "2599dc7ab8d331f815b024e9b664c55d1557ad7819de76a17d195d420047855a",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "belarra-h1500",
+      "observed_at": "2026-12-13T05:22:31.364870+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "253120.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "14979a8d9e9f8ffbd2788505b26c8df887c652ce8634a358fb09247d9b63f25b",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lg950p",
+      "observed_at": "2026-12-13T05:22:31.780757+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "575302.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "9da066f8da36bf03ca9bc495bbbcb952ca840576bd54b0e126dbcc07cdcede0c",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lg3000",
+      "observed_at": "2026-12-13T05:22:34.819749+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "690354.00",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "bdbeb978cbe315a45598c4cc7f7fcbe2defb34bc1791c416d9ef996a69faa239",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lg3000e",
+      "observed_at": "2026-12-13T05:22:37.782548+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "1610812.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "12029e49a6f21c3161785b979b2363d389dd2688ff9e179959f40599c23ae830",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lg7500ex",
+      "observed_at": "2026-12-13T05:22:40.775496+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "690354.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "2021436607cf9cd1af5c12580fd59acd6348d984fb1544329af9577848e7d3aa",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lgi258",
+      "observed_at": "2026-12-13T05:22:43.776868+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "1886948.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "13d2eb5b95a0a4f704da0950901458e5041acf2210181503e6a89df1adace1aa",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-lgi809",
+      "observed_at": "2026-12-13T05:22:46.772429+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "88606.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "69a559f1688e9b0bb12705801296566f00f4fad3f5231f5a8247ebdf61109d33",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-iron1008",
+      "observed_at": "2026-12-13T05:22:49.746597+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": null,
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "28beb2aba46d431a7d700a62b6e3d6585c4f171e023744c931d9178d45f8e8fd",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-iron140",
+      "observed_at": "2026-12-13T05:22:52.780887+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "331367.75",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "eaf9cfce5017d5f00f030e1ddc2f5f4354b99528555388586834845bb565463a",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-ironmig100",
+      "observed_at": "2026-12-13T05:22:55.727702+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "218606.50",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "b4f2b8e1881fd72cea3f99c1f8e1b9da30aaa6451c0bb82035e789818e3aab84",
+      "extractor_version": "gratuito-1.0",
+      "jump_verified": true,
+      "model_id": "lusqtoff-sml1208d",
+      "observed_at": "2026-12-13T05:22:58.745293+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "506254.00",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "f1c1405b39fe0485d5eb164a707d7aea1c757d174e7d11c0236f986628d0ba39",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-evomig175",
+      "observed_at": "2026-12-13T05:23:01.738785+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "217805.28",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "3eda1cea6025f2ca857407a383f73120f94d56ed92e6b764b39708a2fac5d10e",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gsb13re",
+      "observed_at": "2026-12-13T05:23:01.869543+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "299999.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "1254719ad2411a51428fed10c588ed8dcdf40d5d077acbea71d925047a6263c8",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gsb16re",
+      "observed_at": "2026-12-13T05:23:04.871457+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "550000.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "17eb40d0e2fc1abf51dd502bf066f742d4b1410adf507c333613a19663289e98",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gsb185li",
+      "observed_at": "2026-12-13T05:23:07.876955+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "589219.20",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "41dec628e4b211b3fa43954a9cb77f373a4d150e5b6006830108911b300d7e35",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gsb183li",
+      "observed_at": "2026-12-13T05:23:11.106051+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "450000.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "eda0054c9e4bbd808b61d7d7c48c15238100ea3405f11ecda55cc58e2b04ab1c",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gbh185li",
+      "observed_at": "2026-12-13T05:23:13.864538+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "246000.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "0420d903dcdabb580c6a938868ae6ce22b51ef34654ed1cbc664af3155a72674",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-tecd1840libl",
+      "observed_at": "2026-12-13T05:23:16.946824+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "485903.78",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "09114eff5c5ebeba3d42c34b311fea6914ad453b0fa42764b1a8ca21cd854ee1",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-tpcd1880liibl",
+      "observed_at": "2026-12-13T05:23:19.870218+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "166945.44",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "39d5a3401f36114c5fe2427e139351c819a0b6b54cac2bc7adbe2cbc3ab42e90",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gws700",
+      "observed_at": "2026-12-13T05:23:22.867040+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "347022.00",
+      "reference_ars": "400000.00",
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "797602a37a7bc735328c8daa64da013f7de7840848efbd00586150f76df7c57f",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gws18v8",
+      "observed_at": "2026-12-13T05:23:25.860958+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "209820.74",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "50a50cd8f1bf9727e63fe9f31c788e3f3b6c8106f903c21d3c84869def3382a3",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-teag1251010ce",
+      "observed_at": "2026-12-13T05:23:28.858440+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "243000.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "97486b75cdfd8d660278b58203eedfe8aa125ffa29188473c9648fd2653d48eb",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-teag18115qli",
+      "observed_at": "2026-12-13T05:23:31.870962+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "372000.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "ae6d9011e7eb1b81bcf15af887ad4a29926acf1be147ab2d95bf644c46d3bbf1",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-teag180dp",
+      "observed_at": "2026-12-13T05:23:34.876843+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "1100614.28",
+      "reference_ars": null,
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "5792888bd23b8ed57e28d8fe4b52e96fd8c1cf5273992125e9027ed0a15916ba",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-tcsm254",
+      "observed_at": "2026-12-13T05:23:37.920988+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "509873.62",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "83572b1b3ce52b6c497ccd6742f3f8a7537f680eee75e499b08299d2df534d71",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-tcms216",
+      "observed_at": "2026-12-13T05:23:40.867025+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "1135663.20",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "643ed3fa4bb4369e9a9fc1111adbd09fdb3fe002ad49fe1809e03e591023919f",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "einhell-tesm10ldual",
+      "observed_at": "2026-12-13T05:23:43.867444+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "831599.00",
+      "reference_ars": "900000.00",
+      "availability": "agotado",
+      "currency": "ARS",
+      "evidence_sha256": "63f1edb2a509b7eb3b63f38bb6ccb7582dfe8d437c666ae12ba5c16faced7d86",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "bosch-gts254",
+      "observed_at": "2026-12-13T05:23:46.865707+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "184481.07",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "bd977a2da682ca29157290882e3c28862ff6ef9fc407e4586245587c45fd19ec",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "hamilton-hca003",
+      "observed_at": "2026-12-13T05:23:49.960022+00:00",
+      "day_art": "2026-12-13"
+    },
+    {
+      "price_ars": "131026.00",
+      "reference_ars": null,
+      "availability": "disponible",
+      "currency": "ARS",
+      "evidence_sha256": "7ae824d61b488201c4c0a19199b764807afe13a8686918e97a829184a3235c25",
+      "extractor_version": "gratuito-1.0",
+      "model_id": "lusqtoff-scl7108",
+      "observed_at": "2026-12-13T05:23:50.360530+00:00",
+      "day_art": "2026-12-13"
     }
   ],
   "latest_attempts": {
     "lusqtoff-lc2550b8": {
-      "observed_at": "2026-12-12T03:20:34.470262+00:00",
+      "observed_at": "2026-12-13T05:21:47.549161+00:00",
       "status": "ok"
     },
     "lusqtoff-lc2550bk": {
-      "observed_at": "2026-12-12T03:20:37.484923+00:00",
+      "observed_at": "2026-12-13T05:21:50.442223+00:00",
       "status": "ok"
     },
     "lusqtoff-lc3550bk": {
-      "observed_at": "2026-12-12T03:20:40.548102+00:00",
+      "observed_at": "2026-12-13T05:21:53.422377+00:00",
       "status": "ok"
     },
     "lusqtoff-lc0122": {
-      "observed_at": "2026-12-12T03:20:43.436721+00:00",
+      "observed_at": "2026-12-13T05:21:56.394345+00:00",
       "status": "ok"
     },
     "lusqtoff-lc40100": {
-      "observed_at": "2026-12-12T03:20:46.486034+00:00",
+      "observed_at": "2026-12-13T05:21:59.457336+00:00",
       "status": "ok"
     },
     "lusqtoff-lc30100": {
-      "observed_at": "2026-12-12T03:20:49.457714+00:00",
+      "observed_at": "2026-12-13T05:22:02.427364+00:00",
       "status": "ok"
     },
     "lusqtoff-mcl1508": {
-      "observed_at": "2026-12-12T03:20:52.440365+00:00",
+      "observed_at": "2026-12-13T05:22:05.404641+00:00",
       "status": "ok"
     },
     "lusqtoff-lc826": {
-      "observed_at": "2026-12-12T03:20:55.426815+00:00",
+      "observed_at": "2026-12-13T05:22:08.425802+00:00",
       "status": "ok"
     },
     "lusqtoff-hl120": {
-      "observed_at": "2026-12-12T03:20:58.222069+00:00",
+      "observed_at": "2026-12-13T05:22:11.164888+00:00",
       "status": "ok"
     },
     "lusqtoff-hl1007": {
-      "observed_at": "2026-12-12T03:21:01.483421+00:00",
+      "observed_at": "2026-12-13T05:22:14.421118+00:00",
       "status": "ok"
     },
     "lusqtoff-hl18008": {
-      "observed_at": "2026-12-12T03:21:04.228811+00:00",
+      "observed_at": "2026-12-13T05:22:17.172922+00:00",
       "status": "ok"
     },
     "lusqtoff-hl21009": {
-      "observed_at": "2026-12-12T03:21:07.132610+00:00",
+      "observed_at": "2026-12-13T05:22:20.193733+00:00",
       "status": "ok"
     },
     "bosch-ghp450": {
-      "observed_at": "2026-12-12T03:21:11.170403+00:00",
+      "observed_at": "2026-12-13T05:22:23.637643+00:00",
       "status": "ok"
     },
     "belarra-h1200": {
-      "observed_at": "2026-12-12T03:21:16.297510+00:00",
+      "observed_at": "2026-12-13T05:22:28.361383+00:00",
       "status": "ok"
     },
     "belarra-h1500": {
-      "observed_at": "2026-12-12T03:21:19.527800+00:00",
+      "observed_at": "2026-12-13T05:22:31.364870+00:00",
       "status": "ok"
     },
     "lusqtoff-lg950p": {
-      "observed_at": "2026-12-12T03:21:19.747883+00:00",
+      "observed_at": "2026-12-13T05:22:31.780757+00:00",
       "status": "ok"
     },
     "lusqtoff-lg3000": {
-      "observed_at": "2026-12-12T03:21:22.859468+00:00",
+      "observed_at": "2026-12-13T05:22:34.819749+00:00",
       "status": "ok"
     },
     "lusqtoff-lg3000e": {
-      "observed_at": "2026-12-12T03:21:25.620895+00:00",
+      "observed_at": "2026-12-13T05:22:37.782548+00:00",
       "status": "ok"
     },
     "lusqtoff-lg7500ex": {
-      "observed_at": "2026-12-12T03:21:28.691948+00:00",
+      "observed_at": "2026-12-13T05:22:40.775496+00:00",
       "status": "ok"
     },
     "lusqtoff-lgi258": {
-      "observed_at": "2026-12-12T03:21:31.812177+00:00",
+      "observed_at": "2026-12-13T05:22:43.776868+00:00",
       "status": "ok"
     },
     "lusqtoff-lgi809": {
-      "observed_at": "2026-12-12T03:21:34.840732+00:00",
+      "observed_at": "2026-12-13T05:22:46.772429+00:00",
       "status": "ok"
     },
     "lusqtoff-iron1008": {
-      "observed_at": "2026-12-12T03:21:37.975209+00:00",
+      "observed_at": "2026-12-13T05:22:49.746597+00:00",
       "status": "ok"
     },
     "lusqtoff-iron140": {
-      "observed_at": "2026-12-12T03:21:40.930163+00:00",
+      "observed_at": "2026-12-13T05:22:52.780887+00:00",
       "status": "ok"
     },
     "lusqtoff-ironmig100": {
-      "observed_at": "2026-12-12T03:21:43.951354+00:00",
+      "observed_at": "2026-12-13T05:22:55.727702+00:00",
       "status": "ok"
     },
     "lusqtoff-sml1208d": {
-      "observed_at": "2026-12-12T03:21:46.737614+00:00",
+      "observed_at": "2026-12-13T05:22:58.745293+00:00",
       "status": "ok"
     },
     "lusqtoff-evomig175": {
-      "observed_at": "2026-12-12T03:21:49.955764+00:00",
+      "observed_at": "2026-12-13T05:23:01.738785+00:00",
       "status": "ok"
     },
     "bosch-gsb13re": {
-      "observed_at": "2026-12-12T03:21:50.204319+00:00",
+      "observed_at": "2026-12-13T05:23:01.869543+00:00",
       "status": "ok"
     },
     "bosch-gsb16re": {
-      "observed_at": "2026-12-12T03:21:53.199069+00:00",
+      "observed_at": "2026-12-13T05:23:04.871457+00:00",
       "status": "ok"
     },
     "bosch-gsb185li": {
-      "observed_at": "2026-12-12T03:21:56.325646+00:00",
+      "observed_at": "2026-12-13T05:23:07.876955+00:00",
       "status": "ok"
     },
     "bosch-gsb183li": {
-      "observed_at": "2026-12-12T03:21:59.199366+00:00",
+      "observed_at": "2026-12-13T05:23:11.106051+00:00",
       "status": "ok"
     },
     "bosch-gbh185li": {
-      "observed_at": "2026-12-12T03:22:02.344869+00:00",
+      "observed_at": "2026-12-13T05:23:13.864538+00:00",
       "status": "ok"
     },
     "einhell-tecd1840libl": {
-      "observed_at": "2026-12-12T03:22:05.196555+00:00",
+      "observed_at": "2026-12-13T05:23:16.946824+00:00",
       "status": "ok"
     },
     "einhell-tpcd1880liibl": {
-      "observed_at": "2026-12-12T03:22:08.292802+00:00",
+      "observed_at": "2026-12-13T05:23:19.870218+00:00",
       "status": "ok"
     },
     "bosch-gws700": {
-      "observed_at": "2026-12-12T03:22:11.196914+00:00",
+      "observed_at": "2026-12-13T05:23:22.867040+00:00",
       "status": "ok"
     },
     "bosch-gws18v8": {
-      "observed_at": "2026-12-12T03:22:14.197825+00:00",
+      "observed_at": "2026-12-13T05:23:25.860958+00:00",
       "status": "ok"
     },
     "einhell-teag1251010ce": {
-      "observed_at": "2026-12-12T03:22:17.195191+00:00",
+      "observed_at": "2026-12-13T05:23:28.858440+00:00",
       "status": "ok"
     },
     "einhell-teag18115qli": {
-      "observed_at": "2026-12-12T03:22:20.193150+00:00",
+      "observed_at": "2026-12-13T05:23:31.870962+00:00",
       "status": "ok"
     },
     "einhell-teag180dp": {
-      "observed_at": "2026-12-12T03:22:23.199639+00:00",
+      "observed_at": "2026-12-13T05:23:34.876843+00:00",
       "status": "ok"
     },
     "einhell-tcsm254": {
-      "observed_at": "2026-12-12T03:22:26.196138+00:00",
+      "observed_at": "2026-12-13T05:23:37.920988+00:00",
       "status": "ok"
     },
     "einhell-tcms216": {
-      "observed_at": "2026-12-12T03:22:29.195110+00:00",
+      "observed_at": "2026-12-13T05:23:40.867025+00:00",
       "status": "ok"
     },
     "einhell-tesm10ldual": {
-      "observed_at": "2026-12-12T03:22:32.171977+00:00",
+      "observed_at": "2026-12-13T05:23:43.867444+00:00",
       "status": "ok"
     },
     "bosch-gts254": {
-      "observed_at": "2026-12-12T03:22:35.197105+00:00",
+      "observed_at": "2026-12-13T05:23:46.865707+00:00",
       "status": "ok"
     },
     "hamilton-hca003": {
-      "observed_at": "2026-12-12T03:22:38.194420+00:00",
+      "observed_at": "2026-12-13T05:23:49.960022+00:00",
       "status": "ok"
     },
     "lusqtoff-scl7108": {
-      "observed_at": "2026-12-12T03:22:38.648177+00:00",
+      "observed_at": "2026-12-13T05:23:50.360530+00:00",
       "status": "ok"
     }
   },
   "run": {
-    "started_at": "2026-12-13T01:59:13.133812+00:00",
+    "started_at": "2026-12-13T05:21:43.807099+00:00",
+    "finished_at": "2026-12-13T05:23:50.387067+00:00",
     "models": 44,
-    "captured": 0,
+    "captured": 44,
     "failed": 0,
-    "already_captured": 44,
-    "status": "ok",
-    "finished_at": "2026-12-13T01:59:13.134555+00:00"
+    "already_captured": 0,
+    "status": "ok"
   }
 }
