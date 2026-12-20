@@ -36626,12 +36626,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-20T09:45:16.744869+00:00",
-    "finished_at": "2026-12-20T09:47:23.868232+00:00",
+    "started_at": "2026-12-20T13:13:39.324456+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-20T13:13:39.325280+00:00"
   }
 }
