@@ -38078,12 +38078,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-23T10:56:46.197692+00:00",
-    "finished_at": "2026-12-23T10:58:53.361146+00:00",
+    "started_at": "2026-12-23T14:49:39.398217+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-23T14:49:39.399262+00:00"
   }
 }
