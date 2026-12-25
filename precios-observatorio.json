@@ -39046,12 +39046,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-25T11:07:24.163693+00:00",
-    "finished_at": "2026-12-25T11:09:29.609502+00:00",
+    "started_at": "2026-12-25T14:42:29.122235+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-25T14:42:29.123185+00:00"
   }
 }
