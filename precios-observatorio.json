@@ -40014,12 +40014,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-27T10:43:54.115697+00:00",
-    "finished_at": "2026-12-27T10:46:00.576499+00:00",
+    "started_at": "2026-12-27T14:28:00.412463+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-27T14:28:00.413360+00:00"
   }
 }
