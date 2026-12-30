@@ -41466,12 +41466,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-30T11:16:32.818308+00:00",
-    "finished_at": "2026-12-30T11:18:38.265233+00:00",
+    "started_at": "2026-12-30T15:01:33.802935+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-30T15:01:33.803981+00:00"
   }
 }
