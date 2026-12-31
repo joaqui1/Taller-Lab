@@ -41950,12 +41950,12 @@
     }
   },
   "run": {
-    "started_at": "2026-12-31T11:36:43.811660+00:00",
-    "finished_at": "2026-12-31T11:38:50.009355+00:00",
+    "started_at": "2026-12-31T15:14:13.164778+00:00",
     "models": 44,
-    "captured": 44,
+    "captured": 0,
     "failed": 0,
-    "already_captured": 0,
-    "status": "ok"
+    "already_captured": 44,
+    "status": "ok",
+    "finished_at": "2026-12-31T15:14:13.165862+00:00"
   }
 }
