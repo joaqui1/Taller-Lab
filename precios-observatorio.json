@@ -42107,7 +42107,7 @@
       "status": "ok"
     },
     "bosch-ghp450": {
-      "observed_at": "2027-01-01T18:10:44.722006+00:00",
+      "observed_at": "2027-01-01T20:59:25.720368+00:00",
       "status": "error",
       "reason": "HTTP 301"
     },
@@ -42164,87 +42164,87 @@
       "status": "ok"
     },
     "bosch-gsb13re": {
-      "observed_at": "2027-01-01T18:10:48.121998+00:00",
+      "observed_at": "2027-01-01T20:59:30.947120+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "bosch-gsb16re": {
-      "observed_at": "2027-01-01T18:10:51.242086+00:00",
+      "observed_at": "2027-01-01T20:59:34.022867+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
     "bosch-gsb185li": {
-      "observed_at": "2027-01-01T18:10:55.407568+00:00",
+      "observed_at": "2027-01-01T20:59:36.977145+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
     "bosch-gsb183li": {
-      "observed_at": "2027-01-01T18:10:57.124368+00:00",
+      "observed_at": "2027-01-01T20:59:39.988377+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "bosch-gbh185li": {
-      "observed_at": "2027-01-01T18:11:00.123829+00:00",
+      "observed_at": "2027-01-01T20:59:42.978838+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
     "einhell-tecd1840libl": {
-      "observed_at": "2027-01-01T18:11:03.127918+00:00",
+      "observed_at": "2027-01-01T20:59:45.983517+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "einhell-tpcd1880liibl": {
-      "observed_at": "2027-01-01T18:11:06.127919+00:00",
+      "observed_at": "2027-01-01T20:59:48.980465+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "bosch-gws700": {
-      "observed_at": "2027-01-01T18:11:09.125356+00:00",
+      "observed_at": "2027-01-01T20:59:52.009593+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "bosch-gws18v8": {
-      "observed_at": "2027-01-01T18:11:12.121804+00:00",
+      "observed_at": "2027-01-01T20:59:54.975856+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
     "einhell-teag1251010ce": {
-      "observed_at": "2027-01-01T18:11:15.129816+00:00",
+      "observed_at": "2027-01-01T20:59:57.976337+00:00",
       "status": "error",
-      "reason": "HTTP 404"
+      "reason": "HTTP 301"
     },
     "einhell-teag18115qli": {
-      "observed_at": "2027-01-01T18:11:18.116385+00:00",
+      "observed_at": "2027-01-01T21:00:00.961391+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
     "einhell-teag180dp": {
-      "observed_at": "2027-01-01T18:11:21.481678+00:00",
+      "observed_at": "2027-01-01T21:00:03.992416+00:00",
       "status": "error",
       "reason": "HTTP 301"
     },
     "einhell-tcsm254": {
-      "observed_at": "2027-01-01T18:11:24.205888+00:00",
+      "observed_at": "2027-01-01T21:00:06.943383+00:00",
       "status": "error",
-      "reason": "HTTP 404"
+      "reason": "SKU de la oferta cambió"
     },
     "einhell-tcms216": {
-      "observed_at": "2027-01-01T18:11:27.107906+00:00",
+      "observed_at": "2027-01-01T21:00:10.006922+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "einhell-tesm10ldual": {
-      "observed_at": "2027-01-01T18:11:30.153843+00:00",
+      "observed_at": "2027-01-01T21:00:12.977066+00:00",
       "status": "error",
       "reason": "No hay un único producto estructurado con la URL configurada"
     },
     "bosch-gts254": {
-      "observed_at": "2027-01-01T18:11:33.153872+00:00",
+      "observed_at": "2027-01-01T21:00:15.983060+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
     "hamilton-hca003": {
-      "observed_at": "2027-01-01T18:11:36.113909+00:00",
+      "observed_at": "2027-01-01T21:00:18.974118+00:00",
       "status": "error",
       "reason": "SKU de la oferta cambió"
     },
@@ -42254,8 +42254,8 @@
     }
   },
   "run": {
-    "started_at": "2027-01-01T18:10:44.721086+00:00",
-    "finished_at": "2027-01-01T18:11:39.121619+00:00",
+    "started_at": "2027-01-01T20:59:25.719671+00:00",
+    "finished_at": "2027-01-01T21:00:21.982438+00:00",
     "models": 44,
     "captured": 0,
     "failed": 18,
